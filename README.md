@@ -11,7 +11,7 @@
 - **Polyester FDY:** [SunSirs](https://www.sunsirs.com/uk/prodetail-1005.html) — биржевые котировки (Китай)
 - **Polyester POY:** [SunSirs](https://www.sunsirs.com/uk/prodetail-1006.html) — биржевые котировки (Китай)
 - **Хлопок, вискоза, акрил (индекс Cc index, Cotlook A, etc.):** [Sinotex](https://www.sinotex.cn/news/Html/huaxian-info/huaxiandongtai/) — отраслевой портал (Китай)
-- **Валютные курсы:** [exchange-rates.org](https://www.exchange-rates.org/ru/)
+- **Валютные курсы:** [Yahoo Finance](https://finance.yahoo.com/markets/currencies/)
 
 ## Структура файла
 
